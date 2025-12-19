@@ -1,0 +1,1658 @@
+<html lang="pt-br"><head>
+<meta charset="utf-8">
+<!-- Global site tag (gtag.js) - Google Ads: AW-17772690330 -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-17772690330"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17772690330');
+</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Online</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="css2-3" rel="stylesheet">
+  <style>
+    @font-face {
+        font-family: 'Futura-Book';
+        src: url('fonts/Futura-Book.eot');
+        src: url('fonts/Futura-Book.eot') format('embedded-opentype'),
+            url('fonts/Futura-Book.woff2') format('woff2'),
+            url('fonts/Futura-Book.woff') format('woff'),
+            url('fonts/Futura-Book.ttf') format('truetype'),
+            url('images/Futura-Book.svg') format('svg');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    body {
+    font-family: 'Futura-Book', sans-serif;
+    font-weight: 400; /* Exemplo: peso regular */
+    }
+
+
+    .container-bg {
+    background-color: #00a9ad; /* Cor de fallback */
+    background-image: linear-gradient(45deg, #00a9ad, #005ca9); 
+    background-size: cover; /* Garante que cubra toda a área */
+    background-repeat: no-repeat;
+    background-position: center; /* Centraliza o gradiente */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    min-height: 100vh; /* Ocupa toda a altura da tela */
+    width: 100%; /* Ocupa a largura total */
+    font-size: 1.4rem;
+    color: white;
+    margin-bottom: 1rem;
+    
+    }
+
+
+    h1 {
+    font-family: 'Futura-Book', sans-serif;
+    font-weight: 500;
+    }
+
+
+    .container-principal {
+        height: auto;
+        margin: 0 auto;
+        margin-bottom: 1.6rem;
+        background-color: white;
+        width: 450px;
+        max-width: 100%;
+        color: black;
+        background-color: #fff !important;
+        border-radius: .4rem;
+        box-shadow: 0px 4px 8px rgb(0 0 0 / 30%);
+        padding: 0rem 0rem;
+    }
+
+    .container-destaque {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: auto;
+        margin: 0 auto;
+        margin-bottom: 2rem;
+        margin-top: 1.2rem;
+        background-color: #f39200;
+        width: 450px;
+        max-width: 100%;
+        color: black;
+        border-radius: .4rem;
+        padding: 1.4rem 1rem 0rem 1rem;
+    }
+
+    .container-destaque span {
+        margin-top: -2.3rem;
+        margin-bottom: 1rem;
+        background-color: black;
+        padding: .3rem 1.3rem .2rem 1.3rem;
+        border-radius: .2rem;
+        font-size: .9rem;
+        color: white;
+    }
+
+    @media (max-width: 576px) {
+        .container-principal {
+            padding: 0rem 0rem !important;
+        } 
+    }
+
+    .container-principal img {
+        width: 100%;
+    }
+
+    .topo-container {
+        background-color: #65a86b;
+        width: 100%;
+        padding: .4rem 0rem;
+        border-radius: .4rem .4rem 0rem 0rem;
+    }
+
+    .topo-container img {
+        width: 23px;
+    }
+
+    .topo-container h1 {
+        color: white !important;
+        font-size: 1.2rem !important;
+        margin: 0px;
+        margin-left: .4rem !important;
+
+    }
+
+    .container-principal-p {
+        padding: 1rem .4rem;
+    }
+
+    .container-principal b {
+        color: black;
+    }
+
+
+    .container-principal h1 {
+        color: #0070ae;
+        font-size: 1.5rem;
+        margin: .4rem 0rem;
+        text-align: center;
+    }
+
+    .container-principal h2 {
+        color: #4d7880;
+        font-size: 1.1rem;
+        margin: .4rem 0rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    .container-principal h3 {
+        color: #0070ae;
+        font-size: 1.3rem;
+        line-height: 1em;
+        margin: .4rem 0rem;
+        text-align: center;
+        line-height: 1.8rem;
+    }
+
+    .container-principal h3 a{
+        color: #0070ae;
+        font-weight: 600;
+    }
+
+    .line {
+        width: 100%;
+        margin: .8rem 0rem;
+        border-bottom: dashed #bebebe 1px;
+    }
+
+    .dezenas {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        align-items: center; 
+        margin: 1rem 0;
+        gap: 0.2rem;
+    }
+
+    .dezenas span {
+        flex: 1 1 calc(14% - 1rem);
+        max-width: 30px;
+        height: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #0070ae;
+        padding: 0.2rem 0rem 0rem 0rem;
+        border-radius: 50%;
+        color: white;
+        font-size: 0.9rem;
+        margin: 0;
+        line-height: 1;
+    }
+
+
+    .container-principal form {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        color: #4d7880;
+        font-size: 1.1rem;
+        margin-top: .4rem;
+    }
+
+    .container-principal form label {
+        margin-left: .4rem;
+    }
+
+
+    
+    .botoes {
+        margin: 0 auto;
+        width: 90%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1.3rem;
+    }
+
+    .botoes a {
+        width: 100%;
+    }
+
+    .botoes button  {
+        background-color: #f39200;
+        color: white;
+        font-weight: 500;
+        width: 100%;
+        border: none;
+        padding: .5rem 1rem;
+        font-size: 1rem;
+        border-radius: .2rem;
+        margin-bottom: .6rem
+    }
+
+    .botoes button:hover {
+        background-color: #173e68;
+    }
+
+    button.btn-nao {
+         background-color: transparent !important;
+         border: solid 2px grey;
+         color: grey;
+    }
+    
+    .topo {
+            background-image: url('bg-top.html');
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        
+        .topo-fix {
+            background-color: #005da8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: .5rem 0rem;
+        }
+
+        .topo-fix img {
+            width: 45px;
+            text-align: center;
+        }
+
+        .image-lateral img {
+            width: 100%;
+        }
+
+        .topo-cont {
+            padding: 2rem 1rem;
+        }
+
+        .topo-fonts h1 {
+            font-size: 1.9rem;
+            color: white;
+        }
+
+        .topo-fonts h2 {
+            font-size: 1rem;
+            color: white;
+        }
+
+        .topo-fonts {
+            justify-content: center;
+            align-items: start;
+        }
+
+        @media (max-width: 576px) {
+            .topo-fonts h1 {
+                text-align: center;
+            }
+
+            .topo-fonts h2 {
+                text-align: center;
+            }
+
+            .topo-fonts {
+                justify-content: center;
+                align-items: center;
+            }
+        }
+        /* Definir altura e largura */
+    .w-100 {
+        width: 100%;
+    }
+    
+    /* Adicionar cor de fundo na classe topo */
+    .topo {
+        background: linear-gradient(45deg, #00a9ad, #005ca9); /* Gradiente de cor */
+        background-size: cover; /* Cobrir toda a área */
+        background-repeat: no-repeat; /* Evitar repetição */
+        color: #ffffff; /* Cor do texto para contraste */
+        min-height: 50vh; /* Garante altura total da viewport */
+    }
+    
+    /* Ajustar o fixo se necessário */
+    .topo-fix {
+        background-color: rgba(0, 0, 0, 0.1); /* Leve transparência */
+        padding: 10px; /* Espaçamento */
+        text-align: center; /* Centraliza o conteúdo */
+    }
+    
+    /* Ajustar topo-cont */
+    .topo-cont {
+        padding: 2rem 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    /* Ajustar imagem lateral */
+    .image-lateral img {
+        max-width: 100%; /* Ajusta imagem ao container */
+        height: auto;
+    }
+    
+    /* Ajustar textos */
+    .topo-fonts h1 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+    
+    .topo-fonts h2 {
+        font-size: 1.5rem;
+        font-weight: 200;
+    }
+
+  </style>
+  </head><body>
+
+    <style>
+        
+
+
+    </style>
+
+    <div class="w-100 topo">
+        <div class="w-100 topo-fix">
+            <img src="images/icon-caixa.webp" alt="">
+        </div>
+        <div class="container">
+            <div class="row topo-cont">
+                <div class="topo-fonts col-md-6 d-flex flex-column">
+                    <h1>Loterias Online da Caixa</h1>
+                    <h2>Portal Loterias CAIXA: agora você pode apostar na sorte de onde estiver.</h2>
+                </div>
+                <div class="image-lateral col-md-6 d-flex flex-column justify-content-center align-items-center">
+                    <img src="images/image-lateral.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-bg">
+        <h1>Bolões disponíveis:</h1>
+        <!--
+        <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+            <div class="topo-container d-flex justify-content-center align-items-center">
+                <img src="../img/icon-loterias.webp" alt="">
+                <h1>Mega da Virada</h1>
+            </div>
+            <div class="container-principal-p">
+                <h1>R$ 600.000.000,00</h1>
+                <h2>Bolão Especial</h2>
+                <div class="line"></div>
+                <h2>Sorteio: <b>31/12/2024</b></h2>
+                <h2>Composição: <b>1 Bolão com 09 Dezenas</b></h2>
+                <div class="line"></div>
+                <div class="dezenas">
+                    <span>01</span>
+                    <span>02</span>
+                    <span>04</span>
+                    <span>12</span>
+                    <span>14</span>
+                    <span>17</span>
+                    <span>20</span>
+                    <span>27</span>
+                    <span>32</span>
+                </div>
+                <div class="line"></div>
+                <h3>Sua chance de ganhar aumenta em 5x (vezes)!</h3>
+                <div class="line"></div>
+                <h2>Disponíveis: <b>11 Cotas</b></h2>
+                <h2>Valor da Cota: <b>R$29,90</b></h2>
+                <div class="botoes">
+                    <a href="https://pay.loteriascaixabrasil.com/meABG9y1p8DG6Ea"><button><i class="bi bi-cart-fill"></i> GARANTIR</button></a>
+                </div>
+            </div>
+        </div>
+        -->
+
+        <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+            <div class="topo-container d-flex justify-content-center align-items-center">
+                <img src="images/icon-loterias.webp" alt="">
+                <h1>Mega da Virada</h1>
+            </div>
+            <div class="container-principal-p">
+                <h1>R$ 850.000.000,00</h1>
+                <h2>Bolão Especial</h2>
+                <div class="line"></div>
+                <h2>Sorteio: <b>31/12/2025</b></h2>
+                <h2>Composição: <b>1 Bolão com 15 Dezenas</b></h2>
+                <div class="line"></div>
+                <div class="dezenas">
+                    <span>01</span>
+                    <span>03</span>
+                    <span>06</span>
+                    <span>12</span>
+                    <span>15</span>
+                    <span>17</span>
+                    <span>20</span>
+                    <span>22</span>
+                    <span>27</span>
+                    <span>32</span>
+                    <span>31</span>
+                    <span>34</span>
+                    <span>41</span>
+                    <span>42</span>
+                    <span>48</span>
+                    
+                </div>
+                <div class="line"></div>
+                <h3>Sua chance de ganhar aumenta em 37x (vezes)!</h3>
+                <div class="line"></div>
+                <h2>Disponíveis: <b>09 Cotas</b></h2>
+                <h2>Valor da Cota: <b>R$39,90</b></h2>
+                <div class="botoes">
+                    <!-- Botão de compra personalizado para abrir o checkout -->
+                    <button class="garantir-btn" data-valor="39.90" data-valor-format="R$39,90" data-composicao="1 Bolão com 15 Dezenas" data-chance="37x">
+                        <i class="bi bi-cart-fill"></i> GARANTIR
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+            <div class="topo-container d-flex justify-content-center align-items-center">
+                <img src="images/icon-loterias.webp" alt="">
+                <h1>Mega da Virada</h1>
+            </div>
+            <div class="container-principal-p">
+                <h1>R$ 850.000.000,00</h1>
+                <h2>Bolão Especial</h2>
+                <div class="line"></div>
+                <h2>Sorteio: <b>31/12/2025</b></h2>
+                <h2>Composição: <b>1 Bolão com 18 Dezenas</b></h2>
+                <div class="line"></div>
+                <div class="dezenas">
+                    <span>01</span>
+                    <span>05</span>
+                    <span>08</span>
+                    <span>13</span>
+                    <span>15</span>
+                    <span>18</span>
+                    <span>25</span>
+                    <span>26</span>
+                    <span>29</span>
+                    <span>31</span>
+                    <span>33</span>
+                    <span>37</span>
+                    <span>38</span>
+                    <span>41</span>
+                    <span>42</span>
+                    <span>48</span>
+                    <span>49</span>
+                    <span>52</span>
+                </div>
+                <div class="line"></div>
+                <h3>Sua chance de ganhar aumenta em 173x (vezes)!</h3>
+                <div class="line"></div>
+                <h2>Disponíveis: <b>07 Cotas</b></h2>
+                <h2>Valor da Cota: <b>R$69,90</b></h2>
+                <div class="botoes">
+                    <!-- Botão de compra personalizado para abrir o checkout -->
+                    <button class="garantir-btn" data-valor="69.90" data-valor-format="R$69,90" data-composicao="1 Bolão com 18 Dezenas" data-chance="173x">
+                        <i class="bi bi-cart-fill"></i> GARANTIR
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container-destaque">
+            <span>MAIS VENDIDO</span>
+            <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+                <div class="topo-container d-flex justify-content-center align-items-center">
+                    <img src="images/icon-loterias.webp" alt="">
+                    <h1>Mega da Virada</h1>
+                </div>
+                <div class="container-principal-p">
+                    <h1>R$ 850.000.000,00</h1>
+                    <h2>Bolão Especial</h2>
+                    <div class="line"></div>
+                    <h2>Sorteio: <b>31/12/2025</b></h2>
+                    <h2>Composição: <b>1 Bolão com 20 Dezenas</b></h2>
+                    <div class="line"></div>
+                    <div class="dezenas">
+                        <span>01</span>
+                        <span>05</span>
+                        <span>07</span>
+                        <span>11</span>
+                        <span>17</span>
+                        <span>19</span>
+                        <span>20</span>
+                        <span>22</span>
+                        <span>27</span>
+                        <span>32</span>
+                        <span>33</span>
+                        <span>36</span>
+                        <span>37</span>
+                        <span>41</span>
+                        <span>42</span>
+                        <span>48</span>
+                        <span>49</span>
+                        <span>52</span>
+                        <span>58</span>
+                        <span>59</span>
+                    </div>
+                    <div class="line"></div>
+                    <h3>Sua chance de ganhar aumenta em 1.327x (vezes)!</h3>
+                    <div class="line"></div>
+                    <h2>Disponíveis: <b>01 Cotas</b></h2>
+                    <h2>Valor da Cota: <b>R$99,90</b></h2>
+                    <div class="botoes">
+                        <!-- Botão de compra personalizado para abrir o checkout -->
+                        <button class="garantir-btn" data-valor="99.90" data-valor-format="R$99,90" data-composicao="1 Bolão com 20 Dezenas" data-chance="1.327x" style="background-color: #0070ae;">
+                            <i class="bi bi-cart-fill"></i> GARANTIR
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-principal d-flex flex-column justify-content-center align-items-center flex-column">
+            <div class="topo-container d-flex justify-content-center align-items-center">
+                <img src="images/icon-loterias.webp" alt="">
+                <h1>Mega da Virada</h1>
+            </div>
+            <div class="container-principal-p">
+                <h1>R$ 850.000.000,00</h1>
+                <h2>Bolão Especial</h2>
+                <div class="line"></div>
+                <h2>Sorteio: <b>31/12/2025</b></h2>
+                <h2>Composição: <b>1 Bolão com 20 Dezenas</b></h2>
+                <div class="line"></div>
+                <div class="dezenas">
+                    <span>01</span>
+                    <span>03</span>
+                    <span>04</span>
+                    <span>18</span>
+                    <span>16</span>
+                    <span>17</span>
+                    <span>21</span>
+                    <span>23</span>
+                    <span>24</span>
+                    <span>30</span>
+                    <span>33</span>
+                    <span>36</span>
+                    <span>37</span>
+                    <span>41</span>
+                    <span>43</span>
+                    <span>45</span>
+                    <span>49</span>
+                    <span>52</span>
+                    <span>54</span>
+                    <span>56</span>
+                </div>
+                <div class="line"></div>
+                <h3>Sua chance de ganhar aumenta em 100x (vezes)!</h3>
+                <div class="line"></div>
+                <h2>Disponíveis: <b>00 Cotas</b></h2>
+                <h2>Valor da Cota: <b>R$109,90</b></h2>
+                <div class="botoes">
+                    <button class="btn-nao"><i class="bi bi-cart-fill"></i> ESGOTADO</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    
+
+    <!-- Início dos elementos de checkout personalizados -->
+    <!-- Modal de checkout -->
+    <div id="checkoutModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content position-relative">
+            <!-- Cabeçalho do modal com logo centralizada e botão de fechar discreto -->
+            <div class="modal-header">
+                <img src="images/logo-popup.png" alt="Logo" class="modal-logo modal-logo-big">
+                <span class="close-modal" id="closeCheckout">×</span>
+            </div>
+            <h2 class="modal-title">Dados para pagamento</h2>
+            <p><strong>Valor da Cota:</strong> <span id="modalValor"></span></p>
+            <p><strong>Composição:</strong> <span id="modalComposicao"></span></p>
+            <p><strong><span id="modalChance"></span></strong></p>
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required="" placeholder="seu@email.com">
+                    <small id="emailError" class="field-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" required="" placeholder="(xx) xxxxx-xxxx">
+                    <small id="telefoneError" class="field-error"></small>
+                </div>
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required="">
+                </div>
+                <div class="form-group">
+                    <label for="cpfCheckout">CPF</label>
+                    <input type="text" id="cpfCheckout" name="cpfCheckout" required="" readonly="">
+                </div>
+                <button type="button" id="btnGerarPix">Gerar PIX</button>
+            </form>
+        </div>
+    </div>
+    <!-- Modal de PIX -->
+    <div id="pixModal" class="modal-overlay" style="display: none;">
+    <div class="modal-content position-relative">
+        <div class="modal-header">
+            <img src="images/logo-popup.png" alt="Logo" class="modal-logo modal-logo-big">
+        </div>
+        <div class="pix-timer">
+            <span class="pix-timer-text">Seu código Pix expira em</span>
+            <span id="pixCountdown" class="pix-timer-count">09:30</span>
+        </div>
+        <h2 class="modal-title">Pagamento via Pix</h2>
+        <p class="pix-helper-text" style="text-align:center;">
+            Copie o código abaixo para pagar em seu banco:
+        </p>
+        <textarea id="pixCode" readonly="" rows="1" class="pix-code-input"></textarea>
+        <button id="copyPixCode" type="button" class="pix-copy-btn">
+            Copiar código Pix
+        </button>
+        <div class="pix-instructions">
+            <div class="pix-instruction-item">
+                <span class="pix-step-number">1</span>
+                <p>Abra o aplicativo do seu banco ou carteira digital.</p>
+            </div>
+            <div class="pix-instruction-item">
+                <span class="pix-step-number">2</span>
+                <p>Escolha a opção <strong>Pix Copia e Cola</strong>.</p>
+            </div>
+            <div class="pix-instruction-item">
+                <span class="pix-step-number">3</span>
+                <p>Cole o código abaixo e confirme o pagamento.</p>
+            </div>
+            <div class="pix-instruction-item">
+                <span class="pix-step-number">4</span>
+                <p>Pronto! Seu pagamento é confirmado em poucos segundos.</p>
+            </div>
+        </div>
+        <p class="pix-warning">
+            ⚠️ Não feche esta janela até concluir o pagamento.
+        </p>
+        <p id="pixExpiredMsg" class="pix-expired-msg">
+            O tempo da chave expirou? Gere um novo Pix voltando à etapa anterior.
+        </p>
+        <p class="pix-security">
+            🔒 Pagamento 100% seguro e processado automaticamente.
+        </p>
+    </div>
+</div>
+    <style>
+    /* Estilos dos modais de checkout e pix */
+    @keyframes modalFadeIn {
+        from {
+            opacity: 0;
+            transform: scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1050;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    /* Classe aplicada quando o modal deve aparecer */
+    .modal-overlay.show {
+        opacity: 1;
+    }
+    .modal-content {
+        background: #fff;
+        border-radius: .4rem;
+        padding: 1.5rem;
+        width: 90%;
+        max-width: 480px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        color: #4d7880;
+        position: relative;
+        animation: modalFadeIn 0.3s ease;
+    }
+    .modal-content h2 {
+        color: #0070ae;
+        margin-bottom: 1rem;
+        font-size: 1.4rem;
+        text-align: center;
+    }
+    .modal-content p {
+        margin-bottom: .5rem;
+        font-size: 1rem;
+        color: #4d7880;
+    }
+    .modal-content .form-group {
+        margin-bottom: .8rem;
+    }
+    .modal-content label {
+        display: block;
+        margin-bottom: .3rem;
+        font-weight: 500;
+        color: #4d7880;
+    }
+    .modal-content input,
+    .modal-content textarea {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: .25rem;
+        padding: .5rem;
+        font-size: 1rem;
+    }
+    .modal-content button {
+        background-color: #f39200;
+        color: white;
+        border: none;
+        padding: .6rem 1rem;
+        border-radius: .25rem;
+        cursor: pointer;
+        font-size: 1rem;
+        width: 100%;
+        margin-top: .6rem;
+    }
+    .modal-content button:hover {
+        background-color: #173e68;
+    }
+    .close-modal {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        background: transparent;
+        border: none;
+        /* Ajusta o tamanho e a cor do X para ser discreto */
+        font-size: 1rem;
+        color: #999;
+        cursor: pointer;
+        line-height: 1;
+        padding: 0;
+        /* Garante que o botão de fechar fique acima do conteúdo do modal */
+        z-index: 10;
+    }
+    /* Cabeçalho do modal com logo centralizada */
+    .modal-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        margin-bottom: .5rem;
+        /* remove qualquer fundo ou barra colorida herdada */
+        background: transparent;
+        padding: 0;
+    }
+    .modal-header::before,
+    .modal-header::after {
+        content: none;
+    }
+    .modal-logo {
+        max-height: 40px;
+    }
+    </style>
+    <!-- Biblioteca QRCode -->
+    <script src="js/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+
+    <!-- Fim dos elementos de checkout personalizados -->
+    <script src="js/bootstrap.bundle.min-1.js" crossorigin="anonymous"></script>
+  
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const checkoutModal = document.getElementById('checkoutModal');
+    const pixModal      = document.getElementById('pixModal');
+    const pixCodeEl     = document.getElementById('pixCode');
+    const contadorEl    = document.getElementById('contadorPix');
+
+    const emailInput    = document.getElementById('email');
+    const telefoneInput = document.getElementById('telefone');
+    const nomeInput     = document.getElementById('nome');
+    const cpfInput      = document.getElementById('cpfCheckout');
+
+    const modalValor      = document.getElementById('modalValor');
+    const modalComposicao = document.getElementById('modalComposicao');
+    const modalChance     = document.getElementById('modalChance');
+
+    const btnGerarPix = document.getElementById('btnGerarPix');
+
+    const checkoutForm = document.getElementById('checkoutForm');
+    if (checkoutForm) {
+        checkoutForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+        });
+    }
+
+    if (!btnGerarPix) {
+        console.warn('btnGerarPix não encontrado no DOM');
+        return;
+    }
+
+    btnGerarPix.addEventListener('click', function (event) {
+        event.preventDefault();
+        const email    = (emailInput?.value || '').trim();
+        const telefone = (telefoneInput?.value || '').replace(/\D/g, '');
+        const nome     = (nomeInput?.value  || '').trim();
+        const cpf      = (cpfInput?.value   || '').replace(/\D/g, '');
+
+        const noEmailCheckbox = document.getElementById('noEmail');
+        const emailIsRequired = !(noEmailCheckbox && noEmailCheckbox.checked);
+
+        const emailErrorEl    = document.getElementById('emailError');
+        const telefoneErrorEl = document.getElementById('telefoneError');
+
+        if (emailErrorEl) {
+            emailErrorEl.textContent = '';
+            emailErrorEl.classList.remove('show');
+        }
+        if (telefoneErrorEl) {
+            telefoneErrorEl.textContent = '';
+            telefoneErrorEl.classList.remove('show');
+        }
+
+        if (emailIsRequired) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email || !emailRegex.test(email)) {
+                if (emailErrorEl) {
+                    emailErrorEl.textContent = 'Informe um e-mail válido ou marque "Não tenho e-mail".';
+                    emailErrorEl.classList.add('show');
+                }
+                if (emailInput) emailInput.focus();
+                return;
+            }
+        }
+
+        if (!telefone || telefone.length < 10) {
+            if (telefoneErrorEl) {
+                telefoneErrorEl.textContent = 'Preencha o número de telefone.';
+                telefoneErrorEl.classList.add('show');
+            }
+            if (telefoneInput) telefoneInput.focus();
+            return;
+        }
+
+        // Valor do modal
+        let valorStr = (modalValor?.textContent || '').replace('R$', '').trim();
+        valorStr = valorStr.replace(/\./g, '').replace(',', '.');
+        const valorNumero = parseFloat(valorStr);
+        const amountCents = Math.round(valorNumero * 100);
+            // === Google Ads - Iniciar finalização de compra (1) ===
+    try {
+      if (typeof gtag === 'function') {
+
+        // Enhanced conversions: manda email + nome (nome dividido em primeiro / resto)
+        var firstName = '';
+        var lastName  = '';
+
+        if (nome) {
+          var partesNome = nome.trim().split(' ');
+          firstName = partesNome[0] || '';
+          lastName  = partesNome.slice(1).join(' ') || '';
+        }
+
+        // Define os dados de usuário para Enhanced Conversions
+        gtag('set', 'user_data', {
+          email: email || '',
+          address: {
+            first_name: firstName,
+            last_name:  lastName
+          }
+        });
+
+        // Dispara o evento de "Iniciar finalização de compra"
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17772690330/JNiGCMejjNEbEJr31ppC',
+          'value': isNaN(valorNumero) ? 0 : valorNumero,
+          'currency': 'BRL'
+        });
+
+        console.log('[Google Ads] Iniciar finalização de compra enviado com valor:', valorNumero);
+      } else {
+        console.warn('[Google Ads] gtag não está disponível no momento do clique.');
+      }
+    } catch (e) {
+      console.warn('Erro ao enviar conversão do Google Ads:', e);
+    }
+
+
+        // 🔹 META: InitiateCheckout ao clicar em "Gerar PIX"
+        console.log('[PIX] Clique em Gerar PIX, valor lido:', valorNumero);
+        if (!isNaN(valorNumero)) {
+            try {
+                if (typeof fbq === 'function' && typeof getBaseParams === 'function') {
+                    fbq('track', 'InitiateCheckout', getBaseParams({
+                        value: valorNumero,
+                        currency: 'BRL'
+                    }));
+                } else {
+                    console.warn('[PIX] fbq ou getBaseParams não disponíveis');
+                }
+            } catch (e) {
+                console.warn('Erro ao enviar InitiateCheckout', e);
+            }
+        } else {
+            console.warn('[PIX] valorNumero inválido, não foi enviado InitiateCheckout');
+        }
+
+        const composicao = modalComposicao?.textContent || '';
+        const chance     = modalChance?.textContent     || '';
+
+        try {
+            if (nome) localStorage.setItem('nomeCompleto', nome);
+            if (cpf)  localStorage.setItem('cpf', cpf);
+        } catch (e) {
+            console.warn('Falha ao salvar no localStorage', e);
+        }
+
+        const payload = {
+            amount:     amountCents,
+            nome:       nome,
+            email:      email,
+            telefone:   telefone,
+            cpf:        cpf,
+            composicao: composicao,
+            chance:     chance
+        };
+
+        if (btnGerarPix) {
+            btnGerarPix.disabled = true;
+            btnGerarPix.textContent = 'Gerando PIX...';
+        }
+
+        fetch('bynet_pix.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        })
+        .then(res => res.json())
+        .then(data => {
+            console.log('Resposta do servidor PHP/Bynet:', data);
+
+            if (!data.ok || !data.pixCode) {
+                alert(data.error || 'Erro ao gerar PIX. Tente novamente.');
+                return;
+            }
+
+            // Captura e salva o ID da transação retornado pela Bynet
+            var txId = data.transaction_id || data.id || (data.data && data.data.id) || null;
+            if (txId) {
+                window.bynetTransactionId = txId;
+                try {
+                    localStorage.setItem('bynet_transaction_id', txId);
+                } catch (e) {
+                    console.warn('Não foi possível salvar o transaction_id no localStorage', e);
+                }
+                console.log('[Bynet] transaction_id capturado:', txId);
+            } else {
+                console.warn('[Bynet] Nenhum transaction_id encontrado na resposta.');
+            }
+
+            if (checkoutModal) {
+                checkoutModal.style.display = 'none';
+                checkoutModal.classList.remove('show');
+            }
+
+            if (pixCodeEl) {
+                pixCodeEl.value = data.pixCode;
+            }
+
+            if (contadorEl) {
+                let restante = 300;
+                contadorEl.textContent = '05:00';
+                const timerId = setInterval(() => {
+                    const min = String(Math.floor(restante / 60)).padStart(2, '0');
+                    const sec = String(restante % 60).padStart(2, '0');
+                    contadorEl.textContent = min + ':' + sec;
+                    restante--;
+                    if (restante < 0) {
+                        clearInterval(timerId);
+                    }
+                }, 1000);
+            }
+
+            if (pixModal) {
+                pixModal.style.display = 'flex';
+                pixModal.classList.add('show');
+            }
+        })
+        .catch(err => {
+            console.error('Erro ao se comunicar com o servidor PHP/Bynet:', err);
+            alert('Ocorreu um erro ao gerar o Pix. Tente novamente.');
+        })
+        .finally(() => {
+            if (btnGerarPix) {
+                btnGerarPix.disabled = false;
+                btnGerarPix.textContent = 'Gerar PIX';
+            }
+        });
+    });
+});
+</script>
+
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    try {
+        var checkoutModal   = document.getElementById('checkoutModal');
+        var modalValor      = document.getElementById('modalValor');
+        var modalComposicao = document.getElementById('modalComposicao');
+        var modalChance     = document.getElementById('modalChance');
+
+        var emailInput    = document.getElementById('email');
+        var telefoneInput = document.getElementById('telefone');
+        var nomeInput     = document.getElementById('nome');
+        var cpfInput      = document.getElementById('cpfCheckout');
+
+        var nomeStorage = '';
+        var cpfStorage  = '';
+
+        try {
+            if (window.localStorage) {
+                nomeStorage = localStorage.getItem('nomeCompleto') || '';
+                cpfStorage  = localStorage.getItem('cpf') || '';
+            }
+        } catch (e) {
+            console.log('localStorage indisponível', e);
+        }
+
+        function formatCpf(cpf) {
+            if (!cpf) return '';
+            var v = String(cpf).replace(/\D/g, '');
+            if (v.length !== 11) return cpf;
+            return v.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, '$1.$2.$3-$4');
+        }
+
+        var botoes = document.querySelectorAll('.garantir-btn');
+        if (!botoes || botoes.length === 0) {
+            console.log('Nenhum botão .garantir-btn encontrado pelo fallback');
+            return;
+        }
+
+        botoes.forEach ? botoes.forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                if (!checkoutModal) {
+                    console.warn('checkoutModal não encontrado no fallback');
+                    return;
+                }
+
+                var valorFormat = this.getAttribute('data-valor-format') || '';
+                var composicao  = this.getAttribute('data-composicao') || '';
+                var chance      = this.getAttribute('data-chance') || '';
+
+                if (modalValor)      modalValor.textContent      = valorFormat;
+                if (modalComposicao) modalComposicao.textContent = composicao;
+                if (modalChance)     modalChance.textContent     = chance ? 'Sua chance de ganhar aumenta em ' + chance + ' (vezes)!' : '';
+
+                if (nomeInput)     nomeInput.value     = nomeStorage || '';
+                if (cpfInput)      cpfInput.value      = cpfStorage ? formatCpf(cpfStorage) : '';
+                if (emailInput)    emailInput.value    = '';
+                if (telefoneInput) telefoneInput.value = '';
+
+                checkoutModal.style.display = 'flex';
+                checkoutModal.classList.add('show');
+                console.log('Fallback: modal de checkout aberta');
+            });
+        }) : Array.prototype.forEach.call(botoes, function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                if (!checkoutModal) return;
+                checkoutModal.style.display = 'flex';
+                checkoutModal.classList.add('show');
+                console.log('Fallback (sem forEach nativo): modal aberta');
+            });
+        });
+    } catch (err) {
+        console.error('Erro no fallback de abertura da modal:', err);
+    }
+});
+</script>
+
+
+    <script>
+    (function () {
+        var countdownElement = document.getElementById('pixCountdown');
+        if (!countdownElement) return;
+
+        var timeLeft = 10 * 60; // 10 minutos
+        var expiredMsg = document.getElementById('pixExpiredMsg');
+        var timerId;
+
+        function updateCountdown() {
+            var minutes = String(Math.floor(timeLeft / 60)).padStart(2, '0');
+            var seconds = String(timeLeft % 60).padStart(2, '0');
+            countdownElement.textContent = minutes + ':' + seconds;
+
+            if (timeLeft <= 0) {
+                clearInterval(timerId);
+                countdownElement.textContent = '00:00';
+                if (expiredMsg) {
+                    expiredMsg.classList.add('show-msg');
+                }
+                return;
+            }
+
+            timeLeft--;
+        }
+
+        updateCountdown();
+        timerId = setInterval(updateCountdown, 1000);
+    })();
+    </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const btnCopy    = document.getElementById("copyPixCode");
+    const pixCode    = document.getElementById("pixCode");
+    const modalValor = document.getElementById("modalValor");
+
+    if (btnCopy && pixCode) {
+        btnCopy.addEventListener("click", function () {
+            pixCode.select();
+            pixCode.setSelectionRange(0, 99999);
+
+            try {
+                navigator.clipboard.writeText(pixCode.value);
+                btnCopy.textContent = "Copiado!";
+                btnCopy.style.background = "#28a745";
+
+                // 🔹 META: AddPaymentInfo ao copiar o código Pix
+                try {
+                    if (typeof fbq === 'function' && typeof getBaseParams === 'function') {
+                        let valorStr = (modalValor?.textContent || '')
+                          .replace('R$', '')
+                          .trim();
+                        valorStr = valorStr.replace(/\./g, '').replace(',', '.');
+                        const valorNumero = parseFloat(valorStr);
+
+                        if (!isNaN(valorNumero)) {
+                            fbq('track', 'AddPaymentInfo', getBaseParams({
+                                value: valorNumero,
+                                currency: 'BRL'
+                            }));
+                        } else {
+                            console.warn('[PIX] valorNumero inválido no AddPaymentInfo');
+                        }
+                    } else {
+                        console.warn('[PIX] fbq ou getBaseParams não disponíveis no AddPaymentInfo');
+                    }
+                } catch (e) {
+                    console.warn('Erro ao enviar AddPaymentInfo', e);
+                }
+
+                setTimeout(() => {
+                    btnCopy.textContent = "Copiar código Pix";
+                    btnCopy.style.background = "";
+                }, 1500);
+
+            } catch (e) {
+                alert("Não foi possível copiar o código. Copie manualmente.");
+            }
+        });
+    }
+
+});
+</script>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var telInput = document.getElementById('telefone');
+  if (!telInput) return;
+
+  telInput.addEventListener('input', function () {
+    var v = this.value.replace(/\D/g, '');
+    if (v.length > 11) v = v.slice(0, 11);
+
+    var formatted = '';
+    if (v.length > 0) {
+      if (v.length <= 2) {
+        formatted = '(' + v;
+      } else if (v.length <= 7) {
+        formatted = '(' + v.slice(0, 2) + ') ' + v.slice(2);
+      } else {
+        formatted = '(' + v.slice(0, 2) + ') ' + v.slice(2, 7) + '-' + v.slice(7);
+      }
+    }
+
+    this.value = formatted;
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var closeCheckout = document.getElementById('closeCheckout');
+  var checkoutModal = document.getElementById('checkoutModal');
+  if (closeCheckout && checkoutModal) {
+    closeCheckout.addEventListener('click', function () {
+      checkoutModal.style.display = 'none';
+      checkoutModal.classList.remove('show');
+    });
+  }
+});
+</script>
+
+<!-- Google Ads – Visualização de página (2) após 5 segundos -->
+<script>
+  setTimeout(function() {
+    gtag('event', 'conversion', {
+      'send_to': 'AW-17772690330/HCUyCMe0iNEbEJr31ppC'
+    });
+  }, 5000);
+</script>
+
+
+
+
+
+    <style>
+    /* Aumentar logo do modal Pix */
+    .modal-logo.modal-logo-big {
+        max-height: 70px;
+    }
+
+    .pix-timer {
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+        gap: 0.5rem;
+        background: #fff4d9;
+        border-radius: 8px;
+        padding: 0.4rem 0.8rem;
+        margin: 0.5rem 0 1rem;
+        font-size: 0.9rem;
+    }
+
+    .pix-timer-text {
+        font-weight: 500;
+    }
+
+    .pix-timer-count {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: #d9534f;
+    }
+
+    .pix-instructions {
+        background: #f7f9fc;
+        border-radius: 8px;
+        padding: 0.8rem 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .pix-instruction-item {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        margin-bottom: 0.4rem;
+    }
+
+    .pix-instruction-item p {
+        margin: 0;
+        font-size: 0.88rem;
+    }
+
+    .pix-step-number {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: #24CA68;
+        color: #fff;
+        font-size: 0.8rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+    }
+
+    .pix-helper-text {
+        margin: 0.5rem 0 0.3rem;
+        font-size: 0.9rem;
+    }
+
+    #pixCode.pix-code-input {
+        width: 100%;
+        height: 40px;
+        line-height: 40px;
+        padding: 0 0.6rem;
+        border-radius: 6px;
+        border: 1px solid #ddd;
+        font-size: 0.9rem;
+        resize: none;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    .pix-copy-btn {
+        margin-top: 0.6rem;
+        width: 100%;
+        padding: 0.6rem 0.8rem;
+        border-radius: 6px;
+        border: none;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .pix-warning {
+        margin-top: 0.7rem;
+        font-size: 0.8rem;
+        color: #b35a00;
+    }
+
+    .pix-security {
+        margin-top: 0.4rem;
+        font-size: 0.8rem;
+        color: #3c763d;
+    }
+
+    .pix-expired-msg {
+        margin-top: 0.4rem;
+        font-size: 0.8rem;
+        color: #d9534f;
+        display: none;
+    }
+
+    .pix-expired-msg.show-msg {
+        display: block;
+    }
+    </style>
+
+<style>
+.modal-logo-big {
+    max-height: 70px !important;
+}
+</style>
+
+<style>
+#closeCheckout {
+    font-size: 24px !important;
+}
+</style>
+<style>
+.no-email-wrapper {
+    margin-top: 6px;
+}
+.no-email-label {
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.no-email-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+.field-error {
+    color: #d9534f;
+    font-size: 0.8rem;
+    margin-top: 2px;
+    display: none;
+}
+.field-error.show {
+    display: block;
+}
+
+</style>
+
+
+<style>
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);display:none;justify-content:center;align-items:center;z-index:9999;}
+.modal-content{background:#fff;border-radius:10px;max-width:420px;width:100%;padding:16px 18px 20px;position:relative;box-shadow:0 8px 30px rgba(0,0,0,0.3);}
+.modal-header{display:flex;align-items:center;justify-content:center;position:relative;margin-bottom:10px;background:transparent!important;border:none!important;}
+.modal-logo{max-height:34px;width:auto;}
+.close-modal{position:absolute;top:4px;right:6px;font-size:14px;color:#b3b3b3;cursor:pointer;background:none;border:none;padding:0;line-height:1;}
+</style>
+
+<div id="pixModal" class="modal-overlay" style="display: none;">
+ <div class="modal-content">
+  <div class="modal-header">
+   <img src="images/logo-popup.png" class="modal-logo">
+   <span class="close-modal" id="closePix">×</span>
+  </div>
+  <div class="modal-body">
+   <h2>Finalize seu pagamento</h2>
+   <div id="pixQrContainer"></div>
+   <textarea id="pixCodeText" readonly=""></textarea>
+  </div>
+ </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const pixModal=document.getElementById('pixModal');
+ const closePix=document.getElementById('closePix');
+ closePix.onclick=()=>pixModal.style.display='none';
+
+ window.__openPix=(code)=>{
+   pixModal.style.display='flex';
+   document.getElementById('pixCodeText').value=code;
+   document.getElementById('pixQrContainer').innerHTML='';
+   if(window.QRCode) new QRCode(document.getElementById('pixQrContainer'),{text:code,width:220,height:220});
+ };
+
+});
+</script>
+
+<script>
+(function () {
+  var CHECK_INTERVAL_MS = 3500;
+  var STATUS_ENDPOINT   = 'bynet_status.php';
+  var REDIRECT_URL      = 'https://caixaonline.site/mega/3/obrigado.html';
+  var purchaseFired     = false;
+
+  // 👉 marca no localStorage que já disparamos Purchase para esse transaction_id
+  function markPurchaseFired(tx) {
+    try {
+      if (tx) {
+        localStorage.setItem('bynet_purchase_fired_for', tx);
+      }
+      // remove o transaction_id usado (não precisamos mais dele)
+      localStorage.removeItem('bynet_transaction_id');
+    } catch (e) {
+      console.warn('Não foi possível marcar purchase fired no localStorage', e);
+    }
+  }
+
+  function getTransactionId() {
+    // 1) tenta da variável global (sessão atual)
+    if (window.bynetTransactionId) {
+      return window.bynetTransactionId;
+    }
+
+    // 2) tenta do localStorage
+    try {
+      var tx          = localStorage.getItem('bynet_transaction_id');
+      var firedForTx  = localStorage.getItem('bynet_purchase_fired_for');
+
+      // 🚫 se já disparamos Purchase para esse transaction_id, não usa mais
+      if (tx && firedForTx && tx === firedForTx) {
+        console.log('[Bynet] transaction_id já teve Purchase disparado. Ignorando.');
+        return null;
+      }
+
+      if (tx) return tx;
+    } catch (e) {
+      console.warn('Erro ao ler transaction_id do localStorage', e);
+    }
+
+    return null;
+  }
+
+  function getValorFromModal() {
+    var el = document.getElementById('modalValor');
+    if (!el) return 0;
+    var txt = el.textContent || '';
+    txt = txt.replace(/[^\d.,-]/g, '');
+    txt = txt.replace(/\./g, '').replace(',', '.');
+    var v = parseFloat(txt);
+    if (isNaN(v)) return 0;
+    return v;
+  }
+
+  function firePurchase(valor, tx) {
+    if (purchaseFired) {
+      console.log('[Meta Pixel] Purchase já foi disparado nesta sessão. Ignorando.');
+      return;
+    }
+    purchaseFired = true;
+
+    // ✅ marca que esse transaction_id já disparou Purchase
+    markPurchaseFired(tx);
+
+    try {
+      if (typeof fbq === 'function' && typeof getBaseParams === 'function') {
+        fbq('track', 'Purchase', getBaseParams({
+          value: valor,
+          currency: 'BRL'
+        }));
+        console.log('[Meta Pixel] Purchase enviado', {
+          valor: valor,
+          transaction_id: tx
+        });
+      } else {
+        console.warn('fbq ou getBaseParams não disponível no momento do disparo.');
+      }
+    } catch (e) {
+      console.error('Erro ao disparar Purchase:', e);
+    }
+try {
+        if (typeof gtag === 'function') {
+
+            if (!window.__ga_purchase_fired) {
+                window.__ga_purchase_fired = true;
+
+                let emailUser = document.getElementById('email')?.value || '';
+                let nomeUser  = document.getElementById('nome')?.value || '';
+                let firstName = '';
+                let lastName  = '';
+
+                if (nomeUser.trim().length > 0) {
+                    const partes = nomeUser.trim().split(' ');
+                    firstName = partes[0] || '';
+                    lastName  = partes.slice(1).join(' ') || '';
+                }
+
+                gtag('set', 'user_data', {
+                    email: emailUser,
+                    address: {
+                        first_name: firstName,
+                        last_name:  lastName
+                    }
+                });
+
+                gtag('event', 'conversion', {
+                    'send_to': 'AW-17772690330/u3cXCLS-_9AbEJr31ppC',
+                    'value': valor || 0,
+                    'currency': 'BRL',
+                    'transaction_id': tx || ''
+                });
+
+                console.log('[GOOGLE ADS] Purchase enviado:', {
+                    valor: valor,
+                    tx: tx,
+                    email: emailUser
+                });
+            } 
+        }
+    } catch (e) {
+        console.error('Erro ao disparar Google Purchase:', e);
+    }
+    // ==============================
+    // FIM GOOGLE PURCHASE
+    // ==============================
+
+
+    setTimeout(function () {
+      window.location.href = REDIRECT_URL;
+    }, 2000);
+}
+
+  async function checkStatusOnce() {
+    if (purchaseFired) return;
+
+    var tx = getTransactionId();
+    if (!tx) {
+      // sem transaction_id válido, não faz nada
+      return;
+    }
+
+    try {
+      var res = await fetch(STATUS_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: 'transaction_id=' + encodeURIComponent(tx)
+      });
+
+      if (!res.ok) {
+        console.warn('Erro HTTP ao consultar Bynet status:', res.status);
+        return;
+      }
+
+      var data = await res.json();
+      if (!data || !data.ok) {
+        console.warn('Resposta inválida de bynet_status.php:', data);
+        return;
+      }
+
+      var status = String(data.status || data.raw || '').toLowerCase();
+
+      if (
+        status === 'pago' ||
+        status === 'paid' ||
+        status === 'approved' ||
+        status === 'aprovado' ||
+        status === 'confirmed' ||
+        status === 'confirmed_payment' ||
+        status === 'liquidado'
+      ) {
+        var valor = getValorFromModal();
+        firePurchase(valor, tx);
+      }
+    } catch (e) {
+      console.error('Erro ao verificar status Bynet:', e);
+    }
+  }
+
+  function startLoop() {
+    checkStatusOnce();
+    setInterval(checkStatusOnce, CHECK_INTERVAL_MS);
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    startLoop();
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden) {
+      checkStatusOnce();
+    }
+  });
+})();
+</script>
+
+</body><!-- Mirrored from www.tenhaagora.site/mega/3/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 08 Nov 2025 12:39:38 GMT --></html><!-- OVERRIDE MODALS -->
